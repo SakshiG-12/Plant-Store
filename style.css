@@ -1,0 +1,279 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+body{
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+#p1{
+    font-size: 24px;
+    font-family: "Bree Serif";
+    font-weight: 590;
+    color: black;
+}
+
+.logo {
+    width: 80px;
+    height: 70px;
+}
+
+#navItem {
+    color: #2E865F;
+    font-weight: bold;
+    font-family: "Roboto";
+}
+
+
+.card-container {
+    margin: 1px;
+    padding: 13px;
+}
+
+.h2{
+    color: #2E865F;
+    font-family: "Bree serif";
+    /* font-weight: bold; */
+    text-align: center;
+}
+
+.sap{
+    text-align: right;
+    color: #2E865F;
+    font-family: "Bree serif";
+    font-weight: bold;
+}
+
+
+.bg-2{
+    background-color: bisque;
+    color: #2E865F;
+}
+
+.img{
+    height: 250px;
+    width: 26vw;
+}
+
+.bg-strip{
+    background-color: #11643f;
+    color: white;
+    font-family: "Roboto";
+    width: 100vw;
+
+}
+
+.span{
+    color: lightgreen;
+    font-family: "";
+}
+
+.Product-section {
+    background-image: url("bg-product.jpg");
+    background-size: cover;
+    text-align: center;
+    background-color: #e6f6ff;
+    padding: 15px;
+}
+
+.Plant-card-item {
+    text-align: center;
+    background-color: transparent;
+    background-color: lightgreen; opacity: 0.9;
+    width: 50vw;
+    border-radius: 9px;
+    padding: 16px;
+    margin: 15px;
+}
+
+.plant-card-image {
+    height: 200px;
+    width: 95%;
+}
+
+.Plant-card-name {
+    color: #0c54a0;
+    font-family: "Bree serif";
+    font-size: 24px;
+    font-weight: 595;
+}
+
+.Plant-card-price {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 590;
+    text-decoration: underline;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: black;
+    text-align: center;
+}
+
+.p-sub-head{
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin: 6px;
+    text-align: center;
+}
+
+.h4{
+    font-family: "Roboto";
+    /* font-weight: bold; */
+    color: darkblue;
+}
+
+.p-sub-head-2{
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-weight: 590;
+    font-size: 18px;
+}
+
+.bg-inner{
+    background-color: cornsilk;
+}
+
+.indi-img{
+    width: auto;
+    height: 500px;
+}
+
+.plant-card-image-2 {
+    height: 200px;
+    width: 30vw;
+}
+
+.Plant-card-item-2 {
+    text-align: center;
+    border-radius: 9px;
+    padding: 4px;
+    /* margin: 15px; */
+}
+
+.delivery-and-payment-section {
+    background-color: white;
+}
+
+.delivery-and-payment-section-img {
+    width: 270px;
+}
+
+.delivery-and-payment-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.delivery-and-payment-section-description {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.payment-card-img {
+    width: 50px;
+    height: 50px;
+    margin-right: 28px;
+}
+
+.thanking-customers-section {
+    background-image: radial-gradient(#fff8db, #fae38c);
+}
+
+.thanking-customers-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.thanking-customers-section-description {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.thanking-customers-section-img {
+    width: 270px;
+    margin-bottom: 20px;
+}
+
+.thanking-customers-section-modal-title {
+    color: #d0b200;
+    font-weight: 800;
+}
+
+.custom-button {
+    color: white;
+    background-image: linear-gradient(#d0b200, #a58d00);
+    width: 130px;
+    height: 45px;
+    border-width: 0;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.follow-us-section {
+    background-color: white;
+}
+
+.follow-us-section-heading {
+    text-align: center;
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.follow-us-icon-container {
+    background-color: #faf7e8;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    margin: 15px;
+    padding-top: 22px;
+    padding-bottom: 18px;
+    padding-right: 16px;
+    padding-left: 22px;
+}
+
+.bottom-logo {
+    width: 80px;
+    height: 70px;
+}
+
+.footer-section {
+    background-image: url("contact.jpg");
+    background-size: cover;
+}
+
+.footer-section-mail-id {
+    color: #959ead;
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.footer-section-address {
+    color: #959ead;
+    font-family: "Roboto";
+    font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
